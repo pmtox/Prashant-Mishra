@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prashant Mishra – ML engineer exploring research</title>
+<meta name="claude:search" content="Personal portfolio of Prashant Mishra, B.Tech AI &amp; ML student. Projects (Poly-TF, AI4Edu rPPG, LeadPilot AI, GyChat, VeritasAI), competitive programming ratings, skills and contact. Dark and light themes, a live sine-wave hero, and a Ctrl+K command palette. Resembles a research-style developer portfolio.">
+<meta name="description" content="Prashant Mishra: ML engineer exploring research. Projects, competitive programming and contact.">
+<meta name="theme-color" content="#090B0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<script>try{var s=localStorage.getItem('th');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch(e){}</script>
+<style>
+:root{--bg:#090B0E;--bg2:#101419;--tx:#F1F3F4;--tx2:#929BA5;--ac:#C4F36B;--act:#C4F36B;--onac:#090B0E;--bd:rgba(255,255,255,.10);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=light]{--bg:#F5F6F2;--bg2:#ECEee8;--tx:#0C0F12;--tx2:#53606A;--act:#3A6400;--bd:rgba(0,0,0,.12);color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-wrap:pretty}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(var(--bd) 1px,transparent 1px),linear-gradient(90deg,var(--bd) 1px,transparent 1px);background-size:80px 80px;opacity:.3;mask-image:radial-gradient(ellipse at 70% 0,#000,transparent 65%)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--act);outline-offset:3px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--tx2)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+#pg{position:fixed;top:0;left:0;right:0;height:2px;background:var(--ac);transform-origin:left;transform:scaleX(0);z-index:9}
+@supports(animation-timeline:scroll()){#pg{animation:pg linear both;animation-timeline:scroll(root)}@keyframes pg{to{transform:scaleX(1)}}
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 35%}@keyframes rv{from{opacity:0;transform:translateY(28px)}}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:16px}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--tx2);font-size:14px;position:relative;padding:6px 0;transition:color .2s}
+nav ul a:hover,nav ul a.on{color:var(--tx)}
+nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--act);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav ul a.on::after{transform:scaleX(1)}
+.ib{background:none;border:1px solid var(--bd);color:var(--tx);padding:6px 11px;font:inherit;font-size:13px;cursor:pointer;transition:border-color .2s}
+.ib:hover{border-color:var(--act)}
+.tools{display:flex;gap:8px}
+.menu{display:none}
+section{padding:110px 0 0}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;padding-top:76px}
+h1{font-size:clamp(54px,9.8vw,132px);font-weight:600;line-height:.88;letter-spacing:-.045em}
+h1 span{display:block;animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+h1 span+span{animation-delay:.12s;color:transparent;-webkit-text-stroke:1.5px var(--tx)}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}
+.role{font-size:clamp(22px,3vw,34px);margin:28px 0 14px;font-family:'Space Grotesk'}
+.lede{max-width:56ch;color:var(--tx2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{border:1px solid var(--bd);padding:11px 20px;text-decoration:none;font-size:14px;transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--act)}
+.btn.p{background:var(--ac);color:var(--onac);border-color:var(--ac);font-weight:500}
+.viz{border:1px solid var(--bd);background:var(--bg2);padding:14px;margin:0}
+canvas{width:100%;height:240px;display:block;touch-action:pan-y}
+.viz p{margin:10px 0 0}
+.head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--bd);padding-top:18px;margin-bottom:44px;gap:20px;flex-wrap:wrap}
+h2{font-size:clamp(34px,5vw,64px)}
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.about p{margin:0 0 18px;color:var(--tx2);max-width:62ch}
+.about p:first-child{color:var(--tx);font-size:20px;line-height:1.5}
+.proj{border-top:1px solid var(--bd)}
+.proj:last-of-type{border-bottom:1px solid var(--bd)}
+.proj>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:200px 1fr auto auto;gap:20px;padding:28px 0;align-items:baseline;transition:padding .3s}
+.proj>summary::-webkit-details-marker{display:none}
+.proj>summary:hover{padding-left:12px}
+.proj h3{font-size:clamp(28px,4vw,48px);transition:color .2s}
+.proj:hover h3,.proj[open] h3{color:var(--act)}
+.pl{font-size:22px;color:var(--act);transition:transform .3s}
+.proj[open] .pl{transform:rotate(45deg)}
+.live{font:400 12px 'JetBrains Mono';border:1px solid var(--act);color:var(--act);padding:2px 8px}
+.body{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:0 0 40px}
+.body>div{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
+.body h4{font:400 12.5px 'JetBrains Mono';color:var(--act);margin:0 0 6px}
+.body p,.body li{color:var(--tx2);margin:0;font-size:15px}
+.body ul{margin:0;padding-left:18px}
+.full{grid-column:1/-1}
+.eq{font:13px 'JetBrains Mono';background:var(--bg2);border:1px solid var(--bd);padding:12px 14px;color:var(--tx);overflow-x:auto;white-space:pre}
+.links{display:flex;gap:12px;flex-wrap:wrap;grid-column:1/-1}
+.cp{display:grid;grid-template-columns:1.2fr repeat(3,1fr);border:1px solid var(--bd)}
+.cp>div{padding:26px 24px;border-right:1px solid var(--bd)}
+.cp>div:last-child{border:0}
+.cp b{display:block;font:500 clamp(44px,6vw,84px)/1 'Space Grotesk';letter-spacing:-.04em;margin:10px 0 6px}
+.cp small{color:var(--tx2);font-size:14px}
+.cp .big b{color:var(--act)}
+.oss{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:0;border:1px solid var(--bd);border-top:0}
+.oss div{padding:20px 24px;border-right:1px solid var(--bd);font-size:15px;color:var(--tx2)}
+.oss div:last-child{border:0}
+.oss strong{display:block;color:var(--tx);font:500 18px 'Space Grotesk';margin-bottom:4px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--bd)}
+.cols>div{padding:24px;border-right:1px solid var(--bd)}
+.cols>div:last-child{border:0}
+.cols h3{font-size:20px;margin-bottom:14px}
+.cols p{margin:0;color:var(--tx2);font-size:15px;line-height:1.9}
+.q{columns:2;column-gap:60px;margin:0;padding:0;list-style:none}
+.q li{break-inside:avoid;padding:18px 0;border-top:1px solid var(--bd);font:500 22px 'Space Grotesk';letter-spacing:-.01em}
+.q span{display:block;font:400 14px Inter;color:var(--tx2);letter-spacing:0;margin-top:4px}
+.tl{display:grid;grid-template-columns:200px 1fr;gap:6px 30px;padding:24px 0;border-top:1px solid var(--bd)}
+.tl h3{font-size:24px;margin-bottom:6px}
+.tl p,.tl li{color:var(--tx2);margin:0;font-size:15px}
+.tl ul{padding-left:18px;margin:10px 0 0}
+.contact h2{font-size:clamp(40px,7.5vw,104px);margin-bottom:40px}
+.cl{display:flex;flex-wrap:wrap;gap:12px 34px}
+.cl a{border-bottom:1px solid var(--act);text-decoration:none;padding-bottom:2px}
+footer{margin-top:80px;border-top:1px solid var(--bd);padding:22px 0 40px}
+dialog{background:var(--bg2);color:var(--tx);border:1px solid var(--bd);padding:0;width:min(480px,92vw);margin-top:14vh}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog a{display:flex;justify-content:space-between;padding:13px 18px;text-decoration:none;border-bottom:1px solid var(--bd)}
+dialog a:hover,dialog a:focus-visible{background:var(--bg);outline:0;color:var(--act)}
+dialog p{margin:0;padding:12px 18px}
+.dg{width:100%;height:auto;display:block;margin:4px 0 8px}.dg text{fill:var(--tx);font:10.5px 'JetBrains Mono',monospace;text-anchor:middle}.dg rect{fill:var(--bg);stroke:var(--bd)}.dg .fw{stroke:var(--act);stroke-width:1.5;stroke-dasharray:3 6;animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-9}}
+#cv{height:190px}#cs{height:96px;margin-top:8px;border-top:1px solid var(--bd);padding-top:6px}.nz{display:flex;gap:12px;align-items:center;margin-top:10px}.nz input{flex:1;accent-color:var(--act)}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media(max-width:860px){
+.hero,.about,.body,.tl{grid-template-columns:1fr}
+.body>div,.q{grid-template-columns:1fr;columns:1}
+.cols,.cp{grid-template-columns:1fr 1fr}.cols>div,.cp>div,.oss div{border-bottom:1px solid var(--bd)}
+.oss{grid-template-columns:1fr}
+.proj>summary{grid-template-columns:1fr auto auto}.proj>summary .mono{grid-column:1/-1}
+.menu{display:block}.kb{display:none}
+nav ul{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px 24px 20px;border-bottom:1px solid var(--bd);gap:14px}
+nav ul.open{display:flex}
+section{padding-top:80px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<nav aria-label="Primary"><div class="wrap">
+<a href="#top" class="mono" style="text-decoration:none;color:var(--tx)">pmishra / ml</a>
+<ul id="nl">
+<li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#cp">Problem solving</a></li><li><a href="#questions">Questions</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<div class="tools">
+<button class="ib kb" id="kb" aria-label="Open quick jump">Ctrl K</button>
+<button class="ib" id="th" aria-label="Switch to light theme">Light</button>
+<button class="ib menu" id="mb" aria-expanded="false" aria-controls="nl">Menu</button>
+</div></div></nav>
+
+<main id="top">
+<div class="wrap">
+<header class="hero">
+<div>
+<h1><span>Prashant</span><span>Mishra</span></h1>
+<p class="role">ML engineer exploring research.</p>
+<p class="lede">Building intelligent systems, and understanding what makes them work. I’m a B.Tech student in CSE (AI &amp; ML) who reads a paper, rebuilds it from scratch, and checks what the numbers actually say.</p>
+<div class="btns">
+<a class="btn p" href="#projects">Explore projects</a>
+<a class="btn" href="https://github.com/pmtox" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/pmishra24ijk" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" id="rs" href="mailto:pmishraa24@gmail.com?subject=Resume%20request">Request résumé</a>
+</div></div>
+<figure class="viz">
+<canvas id="cv" role="img" aria-label="Animated noisy pulse signal. Move the pointer across it to change frequency."></canvas>
+<canvas id="cs" role="img" aria-label="Live frequency spectrum of the signal above, with its peak marked."></canvas>
+<label class="nz mono">noise<input id="nz" type="range" min="0" max="100" value="15"></label>
+<p class="mono">Top: a noisy pulse signal. Bottom: its spectrum, a DFT computed live in your browser. The peak gives the heart rate, the idea behind rPPG.</p>
+</figure>
+</header>
+</div>
+
+<section id="about" class="rv"><div class="wrap">
+<div class="head"><span class="mono">About</span><h2>Engineering first, theory close behind.</h2></div>
+<div class="about">
+<p>I care about how models work as much as whether they run.</p>
+<div>
+<p>I enjoy the practical side: training, evaluating and serving models behind real APIs. I also want the mathematics underneath, so I read research papers and reproduce their ideas.</p>
+<p>My work spans reproducing a multi-task learning paper, extracting physiological signals from face video, and shipping full-stack AI products with FastAPI and React.</p>
+</div></div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="head"><span class="mono">Open a project for its case study</span><h2>Selected work</h2></div>
+<div id="plist"></div>
+<p class="mono" style="margin-top:18px">More experiments and smaller repositories live on <a href="https://github.com/pmtox?tab=repositories" target="_blank" rel="noopener" style="color:var(--act)">my GitHub</a>.</p>
+</div></section>
+
+<section id="cp" class="rv"><div class="wrap">
+<div class="head"><span class="mono">Algorithms &amp; open source</span><h2>Problem solving</h2></div>
+<div class="cp">
+<div class="big"><span class="mono">Solved</span><b>900+</b><small>DSA problems</small></div>
+<div><span class="mono">LeetCode</span><b>1555</b><small>peak rating</small></div>
+<div><span class="mono">CodeChef</span><b>1439</b><small>peak rating</small></div>
+<div><span class="mono">Codeforces</span><b>1156</b><small>peak rating</small></div>
+</div>
+<div class="oss">
+<div><strong>Paytm Agentathon</strong>Top 10 finalist. AI phishing detection with Python and FastAPI.</div>
+<div><strong>ECWoC’26</strong>Rank 149 of 5,000+ contributors. 10+ merged pull requests.</div>
+<div><strong>Hackathons</strong>IIT Ropar (Social Good) and NIT Jalandhar (Innovate with TRAE).</div>
+</div></div></section>
+
+<section id="questions" class="rv"><div class="wrap">
+<div class="head"><span class="mono">Areas of exploration, not claims of expertise</span><h2>Questions I’m exploring</h2></div>
+<ul class="q">
+<li>How do shared representations help or hurt multiple tasks?<span>Multi-task and representation learning</span></li>
+<li>What does attention actually compute?<span>Transformers and attention mechanisms</span></li>
+<li>What can a camera tell us about the body?<span>Computer vision, physiological signals</span></li>
+<li>Why do deep architectures generalise?<span>Deep learning, statistical learning theory</span></li>
+<li>How small can a model get before it breaks?<span>Model optimisation</span></li>
+<li>How do agents learn from consequences?<span>Reinforcement learning</span></li>
+</ul></div></section>
+
+<section id="skills" class="rv"><div class="wrap">
+<div class="head"><span class="mono">From my résumé</span><h2>Skills</h2></div>
+<div class="cols">
+<div><h3>AI / ML</h3><p>PyTorch, Keras<br>CNNs, BiLSTM, Transformers<br>Multi-task learning<br>NLP, TF-IDF, OpenCV</p></div>
+<div><h3>Data</h3><p>NumPy, Pandas<br>Matplotlib, EDA<br>Data preprocessing</p></div>
+<div><h3>Programming</h3><p>Python, C++, SQL<br>JavaScript<br>DSA, OOP</p></div>
+<div><h3>Engineering</h3><p>FastAPI, REST, WebSockets<br>SQLAlchemy, PostgreSQL<br>React, Git, Netlify, Render</p></div>
+</div></div></section>
+
+<section id="experience" class="rv"><div class="wrap">
+<div class="head"><span class="mono">Timeline</span><h2>Experience &amp; education</h2></div>
+<div class="tl"><span class="mono">2023 – May 2027</span><div><h3>B.Tech, CSE (AI &amp; ML)</h3><p>State Institute of Engineering and Technology, Panchkula</p></div></div>
+<div class="tl"><span class="mono">Jul – Aug 2025</span><div><h3>Industrial trainee, Python &amp; AI/ML</h3><p>Solitaire Infosys, Mohali</p><ul><li>Built VeritasAI, a real/fake news classifier (six-week training, evaluation 92/100).</li><li>Cleaned and labelled 44K+ articles; TF-IDF with Logistic Regression reached 98.54% accuracy on 8,938 held-out articles.</li><li>Served it through a REST endpoint and web UI with class probabilities.</li></ul></div></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div class="head"><span class="mono">Contact</span></div>
+<h2>Have an interesting problem?<br>Let’s explore it.</h2>
+<div class="cl">
+<a href="mailto:pmishraa24@gmail.com">pmishraa24@gmail.com</a>
+<a href="https://www.linkedin.com/in/pmishra24ijk" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/pmtox" target="_blank" rel="noopener">GitHub</a>
+</div>
+<footer class="mono">Prashant Mishra, 2026</footer>
+</div></section>
+</main>
+
+<dialog id="dl" aria-label="Quick jump">
+<p class="mono">Jump to · Esc to close</p>
+<a href="#projects">Projects</a><a href="#cp">Problem solving</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</dialog>
+
+<script>
+/* EDIT HERE: add deployed and repo URLs. Buttons only appear when a URL is set. */
+var RESUME='';
+var G='https://github.com/pmtox?tab=repositories&q=';
+var P=[
+{n:'Poly-TF',t:'PyTorch · CIFAR-10',d:'Multi-task learning from scratch: shared CNN backbone, task prompts and adapters. 85.1% classification and 78.7% rotation accuracy after 40 epochs.',q:'poly',f:['Image','Shared/CNN backbone','Task prompt/+ adapter','Cls head/Rotation head'],live:''},
+{n:'AI4Edu · rPPG',t:'PyTorch · OpenCV · SciPy',d:'Pulse signals from face video using DeepPhys, POS and CHROM. Built for the IIT Ropar hackathon.',q:'ai4edu',f:['Face video','ROI/RGB traces','POS · CHROM/DeepPhys','Bandpass/filter','Peak/heart rate'],live:''},
+{n:'LeadPilot AI',t:'FastAPI · React · Gemini · Groq',d:'Multilingual (English, Hindi, Telugu, Tamil) text and voice sales assistant with lead scoring and a CRM dashboard.',q:'leadpilot',f:['Voice/text','Gemini/Groq','Extract/score','CRM/dashboard'],live:''},
+{n:'GyChat',t:'FastAPI · WebSockets · JWT',d:'Real-time chat platform with JWT auth and persistent history.',q:'gychat',f:['React','WebSocket','FastAPI/JWT','PostgreSQL'],live:''},
+{n:'VeritasAI',t:'Python · Pandas · TF-IDF',d:'Real/fake news classifier: 98.54% accuracy on 8,938 held-out articles.',q:'veritas',f:['44K+/articles','TF-IDF','Logistic/Regression','/predict/API'],live:''}
+];
+function dg(a){var W=a.length*138,h='<svg class="dg" viewBox="0 0 '+W+' 70" role="img" aria-label="Pipeline: '+a.join(' → ').replace(/\//g,' ')+'"><path class="fw" d="M0 35H'+W+'"/>';
+a.forEach(function(s,i){var l=s.split('/'),x=i*138+6;h+='<rect x="'+x+'" y="10" width="124" height="50"/>';l.forEach(function(z,j){h+='<text x="'+(x+62)+'" y="'+(l.length>1?31+j*13:39)+'">'+z+'</text>'})});return h+'</svg>'}
+document.getElementById('plist').innerHTML=P.map(function(p,i){
+return '<details class="proj"'+(i?'':' open')+'><summary><span class="mono">'+p.t+'</span><h3>'+p.n+'</h3>'+(p.live?'<span class="live">Live</span>':'<span></span>')+'<span class="pl" aria-hidden="true">+</span></summary><div class="body"><span></span><div><p class="full">'+p.d+'</p><div class="full">'+dg(p.f)+'</div><div class="links">'+(p.live?'<a class="btn p" href="'+p.live+'" target="_blank" rel="noopener">Live demo</a>':'')+'<a class="btn" href="'+G+p.q+'" target="_blank" rel="noopener">GitHub</a></div></div></div></details>'}).join('');
+if(RESUME){var r=document.getElementById('rs');r.textContent='Résumé';r.href=RESUME;r.target='_blank'}
+/* nav, theme, palette */
+var d=document,R=d.documentElement,mb=d.getElementById('mb'),nl=d.getElementById('nl'),th=d.getElementById('th'),dl=d.getElementById('dl');
+mb.onclick=function(){mb.setAttribute('aria-expanded',nl.classList.toggle('open'))};
+nl.onclick=function(){nl.classList.remove('open')};
+function lab(){var l=R.dataset.theme==='light';th.textContent=l?'Dark':'Light';th.setAttribute('aria-label','Switch to '+(l?'dark':'light')+' theme');d.querySelector('meta[name=theme-color]').content=l?'#F5F6F2':'#090B0E';col()}
+th.onclick=function(){var go=function(){R.dataset.theme=R.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('th',R.dataset.theme)}catch(e){}lab()};d.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?d.startViewTransition(go):go()};
+d.getElementById('kb').onclick=function(){dl.showModal()};
+addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();dl.open?dl.close():dl.showModal()}});
+dl.onclick=function(e){if(e.target===dl||e.target.tagName==='A')dl.close()};
+var ln=[].slice.call(nl.querySelectorAll('a'));
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ln.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});d.querySelectorAll('main section').forEach(function(s){io.observe(s)})}
+/* wave */
+var cs=d.getElementById('cs'),sg=cs.getContext('2d'),nz=d.getElementById('nz'),c=d.getElementById('cv'),x=c.getContext('2d'),f=1.4,tf=1.4,t=0,still=matchMedia('(prefers-reduced-motion:reduce)').matches,C1,C2,C3;
+function col(){var s=getComputedStyle(R);C1=s.getPropertyValue('--act').trim();C2=s.getPropertyValue('--tx2').trim();C3=s.getPropertyValue('--bd').trim();if(still)draw()}
+function sz(){var r=c.getBoundingClientRect(),k=devicePixelRatio||1;c.width=r.width*k;c.height=r.height*k;x.setTransform(k,0,0,k,0,0);var r2=cs.getBoundingClientRect();cs.width=r2.width*k;cs.height=r2.height*k;sg.setTransform(k,0,0,k,0,0)}
+function mv(e){if(e.target===nz)return;var r=c.getBoundingClientRect();tf=.8+3*Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))}
+c.parentNode.addEventListener('pointermove',mv);
+function draw(){var w=c.clientWidth,h=c.clientHeight;x.clearRect(0,0,w,h);
+x.strokeStyle=C3;x.lineWidth=1;x.beginPath();x.moveTo(0,h/2);x.lineTo(w,h/2);x.stroke();
+f+=(tf-f)*.05;t+=.016;var K=(+nz.value)/15;x.globalAlpha=.55;x.strokeStyle=C2;x.beginPath();
+for(var i=0;i<=w;i+=2){var u=i/w*4,n=Math.sin(u*37+t*3)*.06*K+Math.sin(u*13-t*2)*.05*K,y=h/2-(Math.sin(2*Math.PI*f*u-t*3)+n)*h*.3;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();
+x.globalAlpha=1;x.strokeStyle=C1;x.lineWidth=1.8;x.beginPath();
+for(var j=0;j<=w;j+=2){var v=j/w*4,q=h/2-Math.sin(2*Math.PI*f*v-t*3)*h*.3;j?x.lineTo(j,q):x.moveTo(j,q)}x.stroke();
+x.fillStyle=C2;x.font='11px JetBrains Mono,monospace';x.fillText('f = '+f.toFixed(2),10,18);
+var N=96,F=48,mx=0,pk=0,m=[],a,b;for(a=0;a<F;a++){var fr=.6+a*.075,re=0,im=0;for(b=0;b<N;b++){var tt=b/N*4,sv=Math.sin(2*Math.PI*f*tt-t*3)+Math.sin(tt*37+t*3)*.06*K+Math.sin(tt*13-t*2)*.05*K;re+=sv*Math.cos(2*Math.PI*fr*tt);im+=sv*Math.sin(2*Math.PI*fr*tt)}var g=Math.hypot(re,im);m.push(g);if(g>mx){mx=g;pk=fr}}
+var W2=cs.clientWidth,H2=cs.clientHeight,bw=W2/F;sg.clearRect(0,0,W2,H2);for(a=0;a<F;a++){var pkd=m[a]===mx;sg.fillStyle=pkd?C1:C2;sg.globalAlpha=pkd?1:.45;var bh=m[a]/mx*(H2-24);sg.fillRect(a*bw+1,H2-bh,bw-2,bh)}sg.globalAlpha=1;sg.fillStyle=C2;sg.font='11px JetBrains Mono,monospace';sg.fillText('|S(f)| peak '+pk.toFixed(2)+' Hz ≈ '+Math.round(pk*60)+' bpm',6,12);
+
+if(!still&&!d.hidden)requestAnimationFrame(draw)}
+d.addEventListener('visibilitychange',function(){if(!d.hidden&&!still)draw()});
+sz();addEventListener('resize',function(){sz();if(still)draw()});lab();if(!still)draw();
+</script>
+</body>
+</html>
